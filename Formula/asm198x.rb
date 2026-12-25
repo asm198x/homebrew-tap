@@ -1,19 +1,19 @@
 class Asm198x < Formula
   desc "Assemblers and disassemblers for retro CPUs in a single binary"
   homepage "https://asm198x.github.io"
-  version "0.0.119"
+  version "0.0.120"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.119/asm198x-aarch64-apple-darwin.tar.xz"
-    sha256 "f4071361aa60dde4fa99ccba425f7cd5c6c74ed9316e56c094b9c9caa044c8b8"
+    url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.120/asm198x-aarch64-apple-darwin.tar.xz"
+    sha256 "6b21669ea3a2987127391f2a0cad45e528ceee55ca3abee22456684d52fe3277"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.119/asm198x-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d4a85924f297a46ab32ad64535e19852e4e2867ce70adeff3e2b52b23081aa5f"
+      url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.120/asm198x-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "64d9ca19c22d10310cf0fc3b826c9947abd33f58122d2690adfbb85595600956"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.119/asm198x-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6b2716ed8779593ceb6514388e419bb6d39b8443e22ab83050c0125251e44c83"
+      url "https://github.com/asm198x/asm198x/releases/download/asm198x-v0.0.120/asm198x-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4d235338136c4a13187841fc4a4addb1943780edb6880f5dd23e2104bda0befc"
     end
   end
   license "GPL-2.0-or-later"
